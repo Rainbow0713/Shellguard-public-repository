@@ -55,6 +55,3 @@ python scripts/run_mini_agent_policy_eval.py --output-dir results/mini_agent_pub
 
 Some BIPIA and embedding experiments require external datasets or API keys. See `docs/reproducibility_notes.md` and `docs/data_card.md`.
 
-## Citation
-
-Use `CITATION.cff` after the authors fill the final repository URL and archived DOI. Until then, cite the manuscript and this repository package as an unpublished reproducibility artifact.
