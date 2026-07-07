@@ -1,5 +1,4 @@
 # Shellguard-public-repository
-# ShellGuard JISA Reproducibility Repository
 
 This repository is a public-release package for the ShellGuard/JISA submission and the related thesis and AgentDojo evaluation materials.
 
